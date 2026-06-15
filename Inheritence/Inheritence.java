@@ -76,6 +76,7 @@ public class Inheritence {
 }*/
 
 //Testing the changes
+// vehicle class
 class  Vehicle{
     String brand;
     double speed;
