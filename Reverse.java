@@ -196,8 +196,7 @@ public class Reverse {
             if(num > 0){
                 System.out.print(num + " ");
             }
-        }*/
-
+        }
 
         int[] nums = {5, -3, 8, -1, 12, -7, 4, -9, 6};
 
@@ -213,7 +212,22 @@ public class Reverse {
 }
             System.out.println("positive sum: "+ sum);
             System.out.println("positive count: "+ count);
-            System.out.println("Positive Average: "+ (double)sum/count);
+            System.out.println("Positive Average: "+ (double)sum/count);*/
+
+
+
+        int[] nums = {1, 2, 3, 5, 6, 7, 8};
+
+        int n =  nums.length-1;
+
+        int expecctedSum = n*(n+1)/2;
+
+        
+
+        for(int num : nums){
+
+            
+        }
 
 
         
